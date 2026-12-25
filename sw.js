@@ -9,7 +9,7 @@
  * CACHE_NAME 뒤의 10자리 해시는 build_pwa.py 가 index.html 내용 기준으로
  * 자동 갱신합니다. (페이지가 바뀌면 새 캐시 이름 → 새 버전 자동 활성화)
  */
-const CACHE_NAME = 'nawoon-pwa-f5d0a4b30a';
+const CACHE_NAME = 'nawoon-pwa-d59c8e7d34';
 const PRECACHE_URLS = [
   './',
   './index.html',
